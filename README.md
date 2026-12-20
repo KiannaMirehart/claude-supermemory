@@ -361,3 +361,21 @@ max-pool-size = ((cpu-count * 2) + effective-disk-count)
 ### Monitor
 - `hikaricp_connections_active` — should stay below max
 - `hikaricp_connections_pending` — growing = pool too small
+
+
+## Quick Start
+
+Get claude-supermemory up and running in under 5 minutes:
+
+```bash
+# Clone
+git clone https://github.com/KiannaMirehart/claude-supermemory.git && cd claude-supermemory
+
+# Build
+./mvnw package -DskipTests
+
+# Run
+java -jar target/claude-supermemory.jar
+```
+
+Open http://localhost:8080 in your browser. Done!
